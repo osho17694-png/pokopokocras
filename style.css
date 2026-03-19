@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  background: #0f1025;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.screen {
+  display: none;
+}
+
+.screen.active {
+  display: block;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+canvas {
+  width: 100%;
+  height: 100vh;
+  background: black;
+}
